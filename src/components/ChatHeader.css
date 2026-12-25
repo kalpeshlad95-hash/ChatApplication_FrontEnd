@@ -1,0 +1,51 @@
+.chat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.chat-header-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.chat-header-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: #e5e7eb;
+}
+
+.chat-header-info h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #222;
+}
+
+.chat-header-info p {
+  margin: 4px 0 0;
+  font-size: 13px;
+  color: #16a34a;
+}
+
+.chat-header-actions {
+  display: flex;
+  gap: 15px;
+}
+
+.chat-header-actions button {
+  border: none;
+  background: transparent;
+  font-size: 20px;
+  cursor: pointer;
+  color: #555;
+}
+
+.chat-header-actions button:hover {
+  color: #2563eb;
+}
